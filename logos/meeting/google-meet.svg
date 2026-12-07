@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="Google Meet">
+  <path fill="#00897B" d="M8 14h49a9 9 0 0 1 9 9v26a9 9 0 0 1-9 9H8a8 8 0 0 1-8-8V22a8 8 0 0 1 8-8z"/>
+  <path fill="#00AC8C" d="M66 28 88 12c3-2 8 0 8 5v38c0 5-5 7-8 5L66 44z"/>
+  <path fill="#4285F4" d="M8 14h23v44H8a8 8 0 0 1-8-8V22a8 8 0 0 1 8-8z"/>
+  <path fill="#EA4335" d="M31 14h26a9 9 0 0 1 9 9v3H31z"/>
+  <path fill="#FBBC04" d="M31 44h35v5a9 9 0 0 1-9 9H31z"/>
+  <path fill="#34A853" d="M57 14a9 9 0 0 1 9 9v5H57z"/>
+</svg>

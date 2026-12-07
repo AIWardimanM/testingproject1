@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="Zoom">
+  <rect x="2" y="8" width="66" height="56" rx="15" fill="#2D8CFF"/>
+  <path d="M68 27 89 12c3-2 7 0 7 4v40c0 4-4 6-7 4L68 45z" fill="#2D8CFF"/>
+  <path d="M20 25h30a8 8 0 0 1 8 8v6H28a8 8 0 0 1-8-8z" fill="#fff" opacity=".98"/>
+  <path d="M20 39h38v7a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8z" fill="#fff" opacity=".98"/>
+</svg>

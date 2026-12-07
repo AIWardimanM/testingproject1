@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#1B2566" />
+<title>Refreshing | Hub Link DOC</title>
+<link rel="icon" href="../favicon.png" type="image/png" />
+<style>
+  :root {
+    --navy: #27348B; --navy-d: #1B2566; --gold: #F4B740;
+    --ink: #1B2230; --ink-3: #5C6577; --paper: #F4F5F8; --card: #fff; --line: #D6DAE3;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.5; }
+  header { background: var(--navy-d); color: #fff; box-shadow: 0 2px 0 var(--navy); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  .bar { display: flex; align-items: center; gap: 14px; min-height: 64px; }
+  .bar a { color: #fff; text-decoration: none; font-weight: 600; opacity: .9; }
+  .bar a:hover { opacity: 1; text-decoration: underline; }
+  .bar .sep { width: 1px; height: 24px; background: rgba(255,255,255,.3); }
+  .bar b { font-size: 18px; letter-spacing: .02em; }
+  .accent { height: 4px; background: var(--gold); }
+  main.wrap { padding: 36px 20px 40px; }
+  h1 { margin: 0 0 6px; font-size: clamp(26px, 5vw, 36px); color: var(--navy-d); }
+  .lead { margin: 0 0 28px; color: var(--ink-3); max-width: 56ch; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  a.card {
+    display: flex; flex-direction: column; gap: 8px; padding: 18px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    border-top: 4px solid var(--navy); color: inherit; text-decoration: none;
+    transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  a.card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(27,37,102,.14); border-top-color: var(--gold); }
+  a.card:focus-visible { outline: 3px solid #8F9CEE; outline-offset: 2px; }
+  .icon { font-size: 30px; line-height: 1; }
+  .icon img { width: 32px; height: 32px; display: block; }
+  .title { font-weight: 700; font-size: 18px; color: var(--navy-d); }
+  .desc { color: var(--ink-3); font-size: 14px; flex: 1; }
+  .go { color: var(--navy); font-weight: 700; font-size: 14px; }
+  footer { color: var(--ink-3); font-size: 13px; padding-bottom: 32px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><div class="bar">
+    <a href="../">&larr; Kembali ke Hub Link DOC</a>
+    <span class="sep"></span>
+    <b>Refreshing</b>
+  </div></div>
+  <div class="accent"></div>
+</header>
+<main class="wrap">
+  <h1>Refreshing</h1>
+  <p class="lead">Istirahat sebentar di sela pekerjaan. Semua game langsung jalan di browser, tanpa login dan tanpa instalasi.</p>
+  <div class="grid">
+    <a class="card" href="Antigravity-Dino/">
+      <span class="icon"><img src="Antigravity-Dino/logo.svg" alt="" /></span>
+      <span class="title">Antigravity Dino</span>
+      <span class="desc">Dino lari yang lebih tenang, plus Color Clash, Quick Math, Clicky Grid, dan latihan napas.</span>
+      <span class="go">Main &rarr;</span>
+    </a>
+    <a class="card" href="Tetris-js/">
+      <span class="icon">🧱</span>
+      <span class="title">Tetris</span>
+      <span class="desc">Balok klasik dengan hold, antrean berikutnya, suara, dan jeda.</span>
+      <span class="go">Main &rarr;</span>
+    </a>
+    <a class="card" href="Battle-City/">
+      <span class="icon">🛡️</span>
+      <span class="title">Brickline Defense</span>
+      <span class="desc">Game tank bergaya Battle City untuk main sendiri atau berdua.</span>
+      <span class="go">Main &rarr;</span>
+    </a>
+  </div>
+</main>
+<footer>
+  <div class="wrap">Antigravity Dino adalah port web dari
+    <a href="https://github.com/Shrey-55/antigravity-dino" target="_blank" rel="noopener">Shrey-55/antigravity-dino</a> (MIT).</div>
+</footer>
+</body>
+</html>
